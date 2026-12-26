@@ -1,0 +1,524 @@
+/* ==========================================================================
+   PAGE CARTE COMPLÈTE — STYLE LIVRE GASTRONOMIQUE
+   ========================================================================== */
+
+body.carte-page {
+    background: radial-gradient(circle at top, #1b3b2b 0%, #121212 52%);
+    color: var(--color-cream, #F8F5F0);
+    min-height: 100vh;
+}
+
+.menu-book-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 130px 24px 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* En-tête */
+.menu-book-header {
+    text-align: center;
+    max-width: 680px;
+    margin-bottom: 32px;
+}
+
+.menu-book-eyebrow {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--color-gold, #C5A059);
+    margin-bottom: 12px;
+}
+
+.menu-book-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 46px;
+    font-weight: 400;
+    color: var(--color-cream, #F8F5F0);
+    margin-bottom: 14px;
+}
+
+.menu-book-header h1 span {
+    font-style: italic;
+    color: var(--color-gold, #C5A059);
+}
+
+.menu-book-intro {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    color: rgba(248, 245, 240, 0.8);
+}
+
+/* Onglets rapides par chapitre */
+.chapter-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 34px;
+}
+
+.chapter-tab {
+    background: rgba(18, 18, 18, 0.65);
+    color: var(--color-cream, #F8F5F0);
+    border: 1px solid rgba(197, 160, 89, 0.35);
+    padding: 9px 18px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.chapter-tab:hover,
+.chapter-tab.is-active {
+    background-color: var(--color-gold, #C5A059);
+    color: var(--color-onyx, #121212);
+    border-color: var(--color-gold, #C5A059);
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   LIVRE 3D (ORDINATEUR > 960px)
+   ========================================================================== */
+
+.book-stage {
+    width: 100%;
+    max-width: 1080px;
+    perspective: 2200px;
+    scroll-margin-top: 100px;
+}
+
+.book {
+    position: relative;
+    width: 100%;
+    height: 760px;
+    background-color: #161616;
+    border: 2px solid rgba(197, 160, 89, 0.55);
+    box-shadow:
+        0 28px 65px rgba(0, 0, 0, 0.72),
+        0 0 0 8px #0d0d0d,
+        0 0 0 9px rgba(197, 160, 89, 0.25);
+    border-radius: 4px;
+}
+
+/* Ligne de reliure centrale du livre */
+.book::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+    transform: translateX(-50%);
+    background: linear-gradient(
+        to bottom,
+        rgba(197, 160, 89, 0.15),
+        rgba(197, 160, 89, 0.55),
+        rgba(197, 160, 89, 0.15)
+    );
+    z-index: 20;
+    pointer-events: none;
+}
+
+/* Pages fixes (Page 1 à gauche et Page 6 à droite) */
+.page-static {
+    position: absolute;
+    top: 0;
+    width: 50%;
+    height: 100%;
+    z-index: 0;
+}
+
+.page-static--left {
+    left: 0;
+}
+
+.page-static--right {
+    right: 0;
+}
+
+/* Feuillets mobiles qui se retournent en 3D */
+.leaf {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 50%;
+    height: 100%;
+    transform-origin: left center;
+    transform-style: preserve-3d;
+    transition: transform 0.85s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.leaf.is-flipped {
+    transform: rotateY(-180deg);
+}
+
+.leaf__face {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+.leaf__face--back {
+    transform: rotateY(180deg);
+}
+
+/* Aspect papier sombre de chaque page */
+.menu-page {
+    background-color: #191919;
+    padding: 26px;
+    display: flex;
+}
+
+/* Ombre réaliste vers la reliure au centre */
+.page--left {
+    background-image: linear-gradient(to left, rgba(0, 0, 0, 0.48) 0%, transparent 12%);
+}
+
+.page--right {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.48) 0%, transparent 12%);
+}
+
+/* Cadre doré intérieur */
+.page-frame {
+    width: 100%;
+    height: 100%;
+    border: 1px solid rgba(197, 160, 89, 0.32);
+    padding: 26px 24px 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.page-header {
+    text-align: center;
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(197, 160, 89, 0.35);
+}
+
+.page-kicker {
+    display: block;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--color-gold, #C5A059);
+    margin-bottom: 6px;
+}
+
+.page-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 400;
+    color: var(--color-cream, #F8F5F0);
+}
+
+/* Liste des plats avec petites images */
+.dish-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    flex: 1;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.dish-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding-bottom: 16px;
+    border-bottom: 1px dashed rgba(197, 160, 89, 0.22);
+}
+
+.dish-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+/* Vignette photo discrète et bien visible */
+.dish-thumb {
+    width: 68px;
+    height: 68px;
+    flex-shrink: 0;
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid rgba(197, 160, 89, 0.55);
+    background-color: #121212;
+}
+
+.dish-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.dish-item:hover .dish-thumb img {
+    transform: scale(1.1);
+}
+
+.dish-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.dish-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 6px;
+}
+
+.dish-header h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: var(--color-cream, #F8F5F0);
+    line-height: 1.3;
+    transition: color 0.25s ease;
+}
+
+.dish-item:hover .dish-header h3 {
+    color: var(--color-gold, #C5A059);
+}
+
+.dish-price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--color-gold, #C5A059);
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.dish-desc {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 13px;
+    line-height: 1.55;
+    color: rgba(248, 245, 240, 0.74);
+}
+
+/* Encarts Menus Dégustation (Page 5) */
+.tasting-box {
+    border: 1px solid rgba(197, 160, 89, 0.35);
+    background-color: rgba(18, 18, 18, 0.6);
+    padding: 16px 18px;
+}
+
+.tasting-box--highlight {
+    border-color: var(--color-gold, #C5A059);
+    background-color: rgba(27, 59, 43, 0.35);
+}
+
+.page-folio {
+    margin-top: 14px;
+    padding-top: 10px;
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px;
+    letter-spacing: 3px;
+    color: rgba(197, 160, 89, 0.8);
+}
+
+/* ==========================================================================
+   BOUTONS DE NAVIGATION EN BAS DU LIVRE
+   ========================================================================== */
+
+.book-controls {
+    width: 100%;
+    max-width: 1080px;
+    margin-top: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.book-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 26px;
+    background-color: transparent;
+    color: var(--color-gold, #C5A059);
+    border: 1px solid var(--color-gold, #C5A059);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease, opacity 0.25s ease;
+}
+
+.book-btn--primary {
+    background-color: var(--color-terracotta, #9E3B27);
+    border-color: var(--color-terracotta, #9E3B27);
+    color: var(--color-cream, #F8F5F0);
+}
+
+.book-btn:hover:not(:disabled) {
+    background-color: var(--color-gold, #C5A059);
+    border-color: var(--color-gold, #C5A059);
+    color: var(--color-onyx, #121212);
+    transform: translateY(-2px);
+}
+
+.book-btn:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.book-indicator {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: var(--color-cream, #F8F5F0);
+}
+
+.book-hint {
+    margin-top: 16px;
+    font-size: 12px;
+    color: rgba(248, 245, 240, 0.55);
+    text-align: center;
+}
+
+.book-bottom-cta {
+    margin-top: 36px;
+}
+
+.book-bottom-cta .cta {
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.site-footer {
+    background-color: var(--color-onyx, #121212);
+    color: var(--color-gold, #C5A059);
+    text-align: center;
+    padding: 24px 16px;
+    border-top: 1px solid rgba(197, 160, 89, 0.2);
+}
+
+/* ==========================================================================
+   RESPONSIVE TABLETTE & SMARTPHONE (<= 960px : mode 1 page avec transition)
+   ========================================================================== */
+
+@media (max-width: 960px) {
+    .menu-book-section {
+        padding: 96px 16px 60px;
+    }
+
+    .menu-book-header h1 {
+        font-size: 34px;
+    }
+
+    .book-stage {
+        perspective: 1200px;
+    }
+
+    .book {
+        height: auto;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+    }
+
+    .book::after {
+        display: none;
+    }
+
+    /* On neutralise le positionnement 2 pages pour afficher 1 page pleine largeur */
+    .page-static,
+    .leaf,
+    .leaf__face {
+        position: static;
+        width: 100%;
+        height: auto;
+        transform: none !important;
+        backface-visibility: visible;
+        -webkit-backface-visibility: visible;
+    }
+
+    .menu-page {
+        display: none;
+        padding: 16px;
+        background-image: none;
+    }
+
+    .menu-page.is-mobile-active {
+        display: flex;
+        animation: mobilePageTurn 0.45s ease;
+    }
+
+    @keyframes mobilePageTurn {
+        from {
+            opacity: 0;
+            transform: rotateY(-14deg) translateX(18px);
+        }
+        to {
+            opacity: 1;
+            transform: rotateY(0) translateX(0);
+        }
+    }
+
+    .page-frame {
+        padding: 20px 16px 14px;
+    }
+
+    .page-header h2 {
+        font-size: 24px;
+    }
+
+    .dish-list {
+        overflow-y: visible;
+        padding-right: 0;
+    }
+
+    .dish-thumb {
+        width: 60px;
+        height: 60px;
+    }
+
+    .dish-header h3 {
+        font-size: 16px;
+    }
+
+    .dish-price {
+        font-size: 20px;
+    }
+
+    .book-controls {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .book-indicator {
+        order: -1;
+        width: 100%;
+        text-align: center;
+        margin-bottom: 6px;
+    }
+
+    .book-btn {
+        flex: 1;
+        justify-content: center;
+        padding: 12px 14px;
+        font-size: 11px;
+    }
+
+    .book-hint {
+        display: none;
+    }
+}

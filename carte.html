@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La Carte Complète | Restaurant Akem</title>
+    <meta name="description" content="Parcourez la carte complète du Restaurant Akem : entrées raffinées, plats signatures, créations terre et mer, desserts et grands crus.">
+
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@400;500;700&family=Prata&display=swap" rel="stylesheet">
+
+    <!-- Styles globaux (navbar, variables, scrollbar) + styles du livre -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="carte.css">
+</head>
+<body class="carte-page">
+
+    <!-- Même header que index.html avec liens pointant vers l'accueil -->
+    <header class="nav-bar">
+        <div class="logo-container">
+            <a href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" aria-label="Logo Restaurant Akem">
+                    <defs>
+                        <style>
+                            .bg { fill: #121212; }
+                            .circle-emblem { fill: none; stroke: #c5a059; stroke-width: 1.5; }
+                            .letter-a { font-family: 'Cinzel', 'Playfair Display', Georgia, serif; font-size: 46px; font-weight: 600; fill: #c5a059; text-anchor: middle; dominant-baseline: central; }
+                            .title-restaurant { font-family: 'Cinzel', 'Playfair Display', Georgia, serif; font-size: 42px; font-weight: 700; fill: #ffffff; letter-spacing: 3.5px; }
+                            .title-akem { font-family: 'Cinzel', 'Playfair Display', Georgia, serif; font-size: 42px; font-weight: 700; fill: #c5a059; letter-spacing: 3.5px; }
+                            .subtitle { font-family: 'Montserrat', sans-serif; font-size: 19px; font-weight: 400; fill: #c5a059; letter-spacing: 8.5px; }
+                        </style>
+                    </defs>
+                    <rect class="bg" width="100%" height="100%" rx="8"/>
+                    <g transform="translate(120, 120)">
+                        <circle class="circle-emblem" r="54" />
+                        <text class="letter-a" y="-2">A</text>
+                    </g>
+                    <text x="210" y="115">
+                        <tspan class="title-restaurant">RESTAURANT </tspan>
+                        <tspan class="title-akem">AKEM</tspan>
+                    </text>
+                    <text x="212" y="158" class="subtitle">HAUTE GASTRONOMIE</text>
+                </svg>
+            </a>
+        </div>
+
+        <nav class="nav-bar-nav" id="main-nav" aria-label="Navigation principale">
+            <ul class="nav-bar-ul">
+                <li><a href="index.html#hero" class="nav-bar-link">Accueil</a></li>
+                <li><a href="index.html#essence" class="nav-bar-link">L'Essence</a></li>
+                <li><a href="index.html#suggestion" class="nav-bar-link">Suggestions</a></li>
+                <li><a href="carte.html" class="nav-bar-link active">La Carte</a></li>
+                <li><a href="index.html#reservation" class="nav-bar-link">Réservation</a></li>
+            </ul>
+        </nav>
+
+        <div class="reserver-nav">
+            <a href="index.html#reservation" class="cta">Réserver une table</a>
+            <button type="button" class="burger-menu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="menu-book-section">
+
+        <!-- En-tête de la page Carte -->
+        <div class="menu-book-header">
+            <p class="menu-book-eyebrow">Saison Automne — Hiver</p>
+            <h1>La Carte <span>Complète</span></h1>
+            <p class="menu-book-intro">
+                Feuilletez notre livre de cuisine page après page. Chaque création est élaborée à la minute à partir de produits d'exception.
+            </p>
+        </div>
+
+        <!-- Accès rapide par chapitre -->
+        <div class="chapter-tabs" role="tablist" aria-label="Chapitres de la carte">
+            <button type="button" class="chapter-tab is-active" data-spread="0" data-mobile-page="0">Entrées</button>
+            <button type="button" class="chapter-tab" data-spread="0" data-mobile-page="1">Plats Signatures</button>
+            <button type="button" class="chapter-tab" data-spread="1" data-mobile-page="2">Terre &amp; Mer</button>
+            <button type="button" class="chapter-tab" data-spread="1" data-mobile-page="3">Desserts</button>
+            <button type="button" class="chapter-tab" data-spread="2" data-mobile-page="4">Dégustation</button>
+            <button type="button" class="chapter-tab" data-spread="2" data-mobile-page="5">La Cave</button>
+        </div>
+
+        <!-- SCÈNE 3D DU LIVRE -->
+        <div class="book-stage" id="menu-book-top">
+            <div class="book" id="menu-book">
+
+                <!-- =========================================================
+                     PAGE 1 (Base gauche fixe) : ENTRÉES RAFFINÉES
+                     ========================================================= -->
+                <article class="menu-page page--left page-static page-static--left is-mobile-active" data-page="1">
+                    <div class="page-frame">
+                        <header class="page-header">
+                            <span class="page-kicker">Chapitre I</span>
+                            <h2>Entrées Raffinées</h2>
+                        </header>
+
+                        <div class="dish-list">
+                            <div class="dish-item">
+                                <div class="dish-thumb">
+                                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=200&auto=format&fit=crop" alt="Saint-Jacques Poêlées au Caviar" loading="lazy">
+                                </div>
+                                <div class="dish-info">
+                                    <div class="dish-header">
+                                        <h3>Saint-Jacques Poêlées au Caviar</h3>
+                                        <span class="dish-price">42 €</span>
+                                    </div>
+                                    <p class="dish-desc">Velouté de chou-fleur, émulsion au citron vert et délicates feuilles d'or.</p>
+                                </div>
+                            </div>
+
+                            <div class="dish-item">
+                                <div class="dish-thumb">
+                                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=200&auto=format&fit=crop" alt="Foie Gras Poêlé" loading="lazy">
+                                </div>
+                                <div class="dish-info">
+                                    <div class="dish-header">
+                                        <h3>Foie Gras Poêlé au Vin Mousseux</h3>
+                                        <span class="dish-price">38 €</span>
+                                    </div>
+                                    <p class="dish-desc">Chutney de figues fraîches, brioche feuilletée tiède à la fleur de sel.</p>
+                                </div>
+                            </div>
+
+                            <div class="dish-item">
+                                <div class="dish-thumb">
+                                    <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?q=80&w=200&auto=format&fit=crop" alt="Tartare de Thon Rouge Akami" loading="lazy">
+                                </div>
+                                <div class="dish-info">
+                                    <div class="dish-header">
+                                        <h3>Tartare de Thon Rouge Akami</h3>
+                                        <span class="dish-price">36 €</span>
+                                    </div>
+                                    <p class="dish-desc">Avocat brûlé, ponzu à la truffe blanche et tuile fine de sésame noir.</p>
+                                </div>
+                            </div>
+
+                            <div class="dish-item">
+                                <div class="dish-thumb">
+                                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=200&auto=format&fit=crop" alt="Raviole Ouverte aux Morilles" loading="lazy">
+                                </div>
+                                <div class="dish-info">
+                                    <div class="dish-header">
+                                        <h3>Raviole Ouverte aux Morilles</h3>
+                                        <span class="dish-price">30 €</span>
+                                    </div>
+                                    <p class="dish-desc">Pâte fraîche maison, morilles crémées au vin jaune et herbes rares du jardin.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <footer class="page-folio">— 01 —</footer>
+                    </div>
+                </article>
+
+                <!-- =========================================================
+                     FEUILLET 1 (Recto = Page 2 / Verso = Page 3)
+                     ========================================================= -->
+                <div class="leaf" data-leaf="0">
+                    <!-- RECTO : PAGE 2 -->
+                    <article class="menu-page page--right leaf__face leaf__face--front" data-page="2">
+                        <div class="page-frame">
+                            <header class="page-header">
+                                <span class="page-kicker">Chapitre II</span>
+                                <h2>Plats Signatures</h2>
+                            </header>
+
+                            <div class="dish-list">
+                                <div class="dish-item">
+                                    <div class="dish-thumb">
+                                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=200&auto=format&fit=crop" alt="Filet de Bœuf Maturé" loading="lazy">
+                                    </div>
+                                    <div class="dish-info">
+                                        <div class="dish-header">
+                                            <h3>Filet de Bœuf Maturé</h3>
+                                            <span class="dish-price">68 €</span>
+                                        </div>
+                                        <p class="dish-desc">Affiné 45 jours, truffe noire, purée fumée et jus de veau réduit.</p>
+                                    </div>
+                                </div>
+
+                                <div class="dish-item">
+                                    <div class="dish-thumb">
+                                        <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?q=80&w=200&auto=format&fit=crop" alt="Homard Bleu Breton Rôti" loading="lazy">
+                                    </div>
+                                    <div class="dish-info">
+                                        <div class="dish-header">
+                                            <h3>Homard Bleu Breton Rôti</h3>
+                                            <span class="dish-price">85 €</span>
+                                        </div>
+                                        <p class="dish-desc">Beurre clarifié d'algues fraîches, chou vert étuvé et bisque corallienne.</p>
+                                    </div>
+                                </div>
+
+                                <div class="dish-item">
+                                    <div class="dish-thumb">
+                                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=200&auto=format&fit=crop" alt="Pigeon de Racan en Deux Cuissons" loading="lazy">
+                                    </div>
+                                    <div class="dish-info">
+                                        <div class="dish-header">
+                                            <h3>Pigeon de Racan en Deux Cuissons</h3>
+                                            <span class="dish-price">58 €</span>
+                                        </div>
+                                        <p class="dish-desc">Suprême rôti sur l'os, cuisse confite et mousseline de céleri-rave au cacao.</p>
+                                    </div>
+                                </div>
+
+                                <div class="dish-item">
+                                    <div class="dish-thumb">
+                                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=200&auto=format&fit=crop" alt="Turbot Sauvage Poché" loading="lazy">
+                                    </div>
+                                    <div class="dish-info">
+                                        <div class="dish-header">
+                                            <h3>Turbot Sauvage au Lait d'Amande</h3>
+                                            <span class="dish-price">72 €</span>
+                                        </div>
+                                        <p class="dish-desc">Asperges vertes glacées, caviar Daurenki et huile fine de ciboulette.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <footer class="page-folio">— 02 —</footer>
+                        </div>
+                    </article>
+
+                    <!-- VERSO : PAGE 3 -->
+                    <article class="menu-page page--left leaf__face leaf__face--back" data-page="3">
+                        <div class="page-frame">
+                            <header class="page-header">
+                                <span class="page-kicker">Chapitre III</span>
+                                <h2>Créations Terre &amp; Mer</h2>
+                            </header>
+
+                            <div class="dish-list">
+                                <div class="dish-item">
+                                    <div class="dish-thumb">
+                                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=200&auto=format&fit=crop" alt="Carré d'Agneau des Prés-Salés" loading="lazy">
+                                    </div>
+                                    <div class="dish-info">
+                                        <div class="dish-header">
+                                            <h3>Carré d'Agneau des Prés-Salés</h3>
+                                            <span class="dish-price">62 €</span>
+                                        </div>
+                                        <p class="dish-desc">Croûte d'herbes fines, artichauts barigoule et jus infusé au romarin.</p>
+                                    </div>
+                                </div>
+
+                                <div class="dish-item">
+                                    <div class="dish-thumb">
+                                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=200&auto=format&fit=crop" alt="Bar de Ligne Rôti sur Peau" loading="lazy">
+                                    </div>
+                                    <div class="dish-info">
+                                        <div class="dish-header">
+                                            <h3>Bar de Ligne Rôti sur Peau</h3>
+                                            <span class="dish-price">56 €</span>
+                                        </div>
+                                        <p class="dish-desc">Fenouil confit aux agrumes, nage légère au safran et salicorne croquante.</p>
+                                    </div>
+                                </div>
+
+                                <div class="dish-item">
+                                    <div class="dish-thumb">
+                                        <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?q=80&w=200&auto=format&fit=crop" alt="Risotto Acquerello à la Truffe" loading="lazy">
+                                    </div>
+                                    <div class="dish-info">
+                                        <div class="dish-header">
+                                            <h3>Risotto Acquerello à la Truffe</h3>
+                                            <span class="dish-price">49 €</span>
+                                        </div>
+                                        <p class="dish-desc">Parmesan affiné 36 mois, noisettes torréfiées du Piémont et copeaux de truffe.</p>
+                                    </div>
+                                </div>
+
+                                <div class="dish-item">
+                                    <div class="dish-thumb">
+                                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=200&auto=format&fit=crop" alt="Volaille de Bresse Suprême" loading="lazy">
+                                    </div>
+                                    <div class="dish-info">
+                                        <div class="dish-header">
+                                            <h3>Suprême de Volaille de Bresse</h3>
+                                            <span class="dish-price">54 €</span>
+                                        </div>
+                                        <p class="dish-desc">Cuisson douce, girolles poêlées au beurre demi-sel et sauce Albufera.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <footer class="page-folio">— 03 —</footer>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- =========================================================
+                     FEUILLET 2 (Recto = Page 4 / Verso = Page 5)
+                     ========================================================= -->
+                <div class="leaf" data-leaf="1">
+                    <!-- RECTO : PAGE 4 -->
+                    <article class="menu-page page--right leaf__face leaf__face--front" data-page="4">
+                        <div class="page-frame">
+                            <header class="page-header">
+                                <span class="page-kicker">Chapitre IV</span>
+                                <h2>Desserts &amp; Douceurs</h2>
+                            </header>
+
+                            <div class="dish-list">
+                                <div class="dish-item">
+                                    <div class="dish-thumb">
+                                        <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?q=80&w=200&auto=format&fit=crop" alt="Sphère Chocolat et Feuille d'Or" loading="lazy">
+                                    </div>
+                                    <div class="dish-info">
+                                        <div class="dish-header">
+                                            <h3>Sphère Chocolat &amp; Feuille d'Or</h3>
+                                            <span class="dish-price">28 €</span>
+                                        </div>
+                                        <p class="dish-desc">Grand Cru 70 %, cœur vanille Bourbon et caramel au beurre salé versé à table.</p>
+                                    </div>
+                                </div>
+
+                                <div class="dish-item">
+                                    <div class="dish-thumb">
+                                        <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?q=80&w=200&auto=format&fit=crop" alt="Soufflé Chaud au Grand Marnier" loading="lazy">
+                                    </div>
+                                    <div class="dish-info">
+                                        <div class="dish-header">
+                                            <h3>Soufflé Chaud au Grand Marnier</h3>
+                                            <span class="dish-price">24 €</span>
+                                        </div>
+                                        <p class="dish-desc">Aérien et doré à la minute, servi avec son sorbet à l'orange sanguine.</p>
+                                    </div>
+                                </div>
+
+                                <div class="dish-item">
+                                    <div class="dish-thumb">
+                                        <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?q=80&w=200&auto=format&fit=crop" alt="Mille-Feuille Vanille Bleue" loading="lazy">
+                                    </div>
+                                    <div class="dish-info">
+                                        <div class="dish-header">
+                                            <h3>Mille-Feuille à la Vanille Bleue</h3>
+                                            <span class="dish-price">26 €</span>
+                                        </div>
+                                        <p class="dish-desc">Pâte feuilletée caramélisée et crème diplomate à la vanille de La Réunion.</p>
+                                    </div>
+                                </div>
+
+                                <div class="dish-item">
+                                    <div class="dish-thumb">
+                                        <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?q=80&w=200&auto=format&fit=crop" alt="Tartelette Citron Yuzu" loading="lazy">
+                                    </div>
+                                    <div class="dish-info">
+                                        <div class="dish-header">
+                                            <h3>Tartelette Yuzu &amp; Meringue</h3>
+                                            <span class="dish-price">22 €</span>
+                                        </div>
+                                        <p class="dish-desc">Sablé breton doré, crémeux vif au yuzu et nuage de meringue flambée.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <footer class="page-folio">— 04 —</footer>
+                        </div>
+                    </article>
+
+                    <!-- VERSO : PAGE 5 -->
+                    <article class="menu-page page--left leaf__face leaf__face--back" data-page="5">
+                        <div class="page-frame">
+                            <header class="page-header">
+                                <span class="page-kicker">Chapitre V</span>
+                                <h2>Fromages &amp; Dégustation</h2>
+                            </header>
+
+                            <div class="dish-list">
+                                <div class="dish-item">
+                                    <div class="dish-thumb">
+                                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=200&auto=format&fit=crop" alt="Assiette d'Affinage de Fromages Rares" loading="lazy">
+                                    </div>
+                                    <div class="dish-info">
+                                        <div class="dish-header">
+                                            <h3>Assiette de Fromages Affinés</h3>
+                                            <span class="dish-price">30 €</span>
+                                        </div>
+                                        <p class="dish-desc">Sélection de notre Maître Fromager, pain aux noix tiède et confit d'églantine.</p>
+                                    </div>
+                                </div>
+
+                                <div class="tasting-box">
+                                    <div class="dish-header">
+                                        <h3>Menu Découverte — 5 Temps</h3>
+                                        <span class="dish-price">145 €</span>
+                                    </div>
+                                    <p class="dish-desc">
+                                        Amuse-bouches, deux entrées de saison, plat signature terre ou mer, pré-dessert et dessert au choix.
+                                    </p>
+                                </div>
+
+                                <div class="tasting-box tasting-box--highlight">
+                                    <div class="dish-header">
+                                        <h3>Grand Menu Prestige Akem — 7 Temps</h3>
+                                        <span class="dish-price">210 €</span>
+                                    </div>
+                                    <p class="dish-desc">
+                                        L'expression intégrale de notre Chef : Saint-Jacques au caviar, Homard bleu, Filet de bœuf maturé, chariot de fromages et Sphère chocolat &amp; or.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <footer class="page-folio">— 05 —</footer>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- =========================================================
+                     PAGE 6 (Base droite fixe) : LA CAVE & ACCORDS
+                     ========================================================= -->
+                <article class="menu-page page--right page-static page-static--right" data-page="6">
+                    <div class="page-frame">
+                        <header class="page-header">
+                            <span class="page-kicker">Chapitre VI</span>
+                            <h2>La Cave &amp; Accords</h2>
+                        </header>
+
+                        <div class="dish-list">
+                            <div class="dish-item">
+                                <div class="dish-thumb">
+                                    <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=200&auto=format&fit=crop" alt="Accord Grands Crus" loading="lazy">
+                                </div>
+                                <div class="dish-info">
+                                    <div class="dish-header">
+                                        <h3>Accord Mets &amp; Grands Crus</h3>
+                                        <span class="dish-price">95 €</span>
+                                    </div>
+                                    <p class="dish-desc">Cinq verres sélectionnés par notre Chef Sommelier parmi nos 450 références.</p>
+                                </div>
+                            </div>
+
+                            <div class="dish-item">
+                                <div class="dish-thumb">
+                                    <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=200&auto=format&fit=crop" alt="Champagne Millésimé" loading="lazy">
+                                </div>
+                                <div class="dish-info">
+                                    <div class="dish-header">
+                                        <h3>Champagne Blanc de Blancs</h3>
+                                        <span class="dish-price">26 €</span>
+                                    </div>
+                                    <p class="dish-desc">La coupe — bulle fine, notes de brioche chaude et d'agrumes confits.</p>
+                                </div>
+                            </div>
+
+                            <div class="dish-item">
+                                <div class="dish-thumb">
+                                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=200&auto=format&fit=crop" alt="Accord Infusions et Élixirs Sans Alcool" loading="lazy">
+                                </div>
+                                <div class="dish-info">
+                                    <div class="dish-header">
+                                        <h3>Accord Botanique Sans Alcool</h3>
+                                        <span class="dish-price">55 €</span>
+                                    </div>
+                                    <p class="dish-desc">Infusions à froid, jus clarifiés, thés grands crus et élixirs d'herbes maison.</p>
+                                </div>
+                            </div>
+
+                            <div class="dish-item">
+                                <div class="dish-thumb">
+                                    <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=200&auto=format&fit=crop" alt="Eaux Minérales et Cafés d'Origine" loading="lazy">
+                                </div>
+                                <div class="dish-info">
+                                    <div class="dish-header">
+                                        <h3>Eaux Minérales &amp; Cafés Rares</h3>
+                                        <span class="dish-price">12 €</span>
+                                    </div>
+                                    <p class="dish-desc">Eau de source plate ou finement pétillante, grands cafés torréfiés et mignardises.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <footer class="page-folio">— 06 —</footer>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+
+        <!-- Contrôles en bas du livre (Page précédente / suivante) -->
+        <div class="book-controls">
+            <button type="button" class="book-btn" id="prev-page-btn" disabled>
+                <span aria-hidden="true">←</span> Page précédente
+            </button>
+
+            <span class="book-indicator" id="book-indicator">Pages 1 – 2 / 6</span>
+
+            <button type="button" class="book-btn book-btn--primary" id="next-page-btn">
+                Page suivante <span aria-hidden="true">→</span>
+            </button>
+        </div>
+
+        <p class="book-hint">Astuce : vous pouvez aussi tourner les pages avec les flèches ← et → de votre clavier.</p>
+
+        <div class="book-bottom-cta">
+            <a href="index.html#reservation" class="cta">Réserver votre table</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        &copy; 2026 Restaurant Akem. Tous droits réservés.
+    </footer>
+
+    <script src="script.js" defer></script>
+    <script src="carte.js" defer></script>
+</body>
+</html>
