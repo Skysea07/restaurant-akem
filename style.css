@@ -1009,6 +1009,13 @@ SECTION CARTE-MENU
    ======================================================*/
 @media (max-width: 768px)
 {
+    ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    border: 1px solid var(--color-onyx, #121212);
+  }
 
     /*================
     HEADER
