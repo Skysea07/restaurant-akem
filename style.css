@@ -910,11 +910,22 @@ SECTION CARTE-MENU
     .nav-bar {
         height: 60px; 
         padding: 0 16px;
-        width: 100%;
+        gap: 12px;
     }
 
     .logo-container{
-        height: 60px;
+        height: 36px;
+    min-width: 0;
+    max-width: calc(100% - 44px); /* Réservation place pour hamburger */
+    display: flex;
+    align-items: center;
+    }
+
+    .navbar__logo svg, .navbar__logo img {
+        height: 100%;
+        max-width: 100%;
+        width: auto;
+        display: block;
     }
 
     .nav-bar-nav{
@@ -954,6 +965,8 @@ SECTION CARTE-MENU
     background: transparent;
     border: none;
     cursor: pointer;
+
+    flex-schrink: 0;
   }
 
   .burger-menu span {
@@ -994,6 +1007,10 @@ SECTION CARTE-MENU
     letter-spacing: 2px;
     padding: 12px 16px; /* Zone tactile confortable */
   }
+
+  .reserver-nav {
+    display: none; 
+    }
 
 
 
