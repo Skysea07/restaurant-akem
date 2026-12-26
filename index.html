@@ -18,30 +18,14 @@
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:type" content="website">
-    <meta property="og.site_name" content="Restaurant Akem">
+    <meta property="og:site_name" content="Restaurant Akem">
 
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="images/favicon.png" type="image/x-icon">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Prata&display=swap" rel="stylesheet">
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@400;500;700&family=Prata&display=swap" rel="stylesheet">
 
     <meta name="google-site-verification" content="nDJefyHogzpbFv7Buam0xuyVLorA3zXD1tPA-_aVRjY" />
 </head>
@@ -119,7 +103,7 @@
 
         <nav class="nav-bar-nav" id="main-nav" aria-label="Navigation principale">
             <ul class="nav-bar-ul">
-                <li><a href="#hero" class=" nav-bar-linkactive">Accueil</a></li>
+                <li><a href="#hero" class=" nav-bar-link active">Accueil</a></li>
                 <li><a href="#essence" class="nav-bar-link">L'essence</a></li>
                 <li><a href="#suggestion" class="nav-bar-link">Suggestion</a></li>
                 <li><a href="#carte" class="nav-bar-link">La Carte</a></li>
@@ -160,11 +144,12 @@
                 <div class="boutons-action-hero">
 
                         <div class="explorer transform">
-                            <a href="carte.html">EXPLORER LE MENU</a>
-                            <svg viexBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" troke-width="10">
+                            <a href="carte.html">EXPLORER LE MENU
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" troke-width="10">
                                 <line x1="7" y1="12" x2="23" y2="12"></line>
                                 <polyline points=" 15,6 23,12 15,18"/>
                             </svg>
+                            </a>
                         </div>
 
                         <div class="vitre transform ">
@@ -176,7 +161,7 @@
 
                     <div class="parcours">
                         <div>
-                            <span class>3 Étoiles</span>  
+                            <span>3 Étoiles</span>  
                         </div>
 
                         <div>
@@ -229,14 +214,14 @@
 
             <div class="colonne col2">
 
-                <h3 class="titre">
+                <p class="titre">
                     <svg viewBox="0 0 60 5" width="60" height="5" fill="none" stroke="#c5a059" troke-width="2">
                         
                          <rect x="0" y="0" width="50" height="2" fill="#c5a059"></rect>
                          
                     </svg>
                     <span class="h3">Philosophie & Vision</span> 
-                </h3>
+                </p>
                     
                 <h2>
                     L'Essence de la Gastronomie <br>
@@ -262,11 +247,13 @@
                 </div>
 
                 <div>
-                    Decouvrir notre histoire 
-                    <svg viexBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" troke-width="10">
-                        <line x1="7" y1="12" x2="23" y2="12"></line>
-                        <polyline points=" 15,6 23,12 15,18"/>
-                    </svg>
+                    <a>
+                        Decouvrir notre histoire 
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" troke-width="10">
+                            <line x1="7" y1="12" x2="23" y2="12"></line>
+                            <polyline points=" 15,6 23,12 15,18"/>
+                        </svg>
+                    </a>    
                 </div>
             </div>
         </section>
@@ -292,9 +279,9 @@
 
                     <div>
                         <div class="carte">
-                            <h3 class="carte-titre" >Filet de Bœuf Maturé</h3>
+                            <p class="carte-titre" >Filet de Bœuf Maturé</p>
 
-                            <h3 class="carte-prix">68 €</h3>
+                            <p class="carte-prix">68 €</p>
                         </div>
 
                         <div>
@@ -322,9 +309,9 @@
 
                     <div>
                         <div class="carte">
-                            <h3 class="carte-titre" >Homard Bleu Rôti</h3>
+                            <p class="carte-titre" >Homard Bleu Rôti</p>
 
-                            <h3 class="carte-prix"><span>85 €</span></h3>
+                            <p class="carte-prix"><span>85 €</span></p>
 
                         </div>
 
@@ -353,9 +340,9 @@
 
                     <div>
                         <div class="carte">
-                            <h3 class="carte-titre" >Sphère Chocolat & Or</h3>
+                            <p class="carte-titre" >Sphère Chocolat & Or</p>
 
-                            <h3 class="carte-prix"><span>28 €</span></h3>
+                            <p class="carte-prix"><span>28 €</span></p>
 
                         </div>
 
@@ -372,9 +359,6 @@
 
                         <div class="carte-cta">
                             Voir le détail
-                        </div>
-                    </div>
-
                         </div>
                     </div>
                 </div>
@@ -401,9 +385,9 @@
 
                 <div>
                     <div>
-                        <h3>Filet de Bœuf Maturé (Signature)</h3>
+                        <p class="carte-titre">Filet de Bœuf Maturé (Signature)</p>
 
-                        <h3>68€</h3>
+                        <p class="carte-prix">68€</p>
                     </div>
                     
                     <p>
@@ -413,9 +397,9 @@
 
                 <div>
                     <div>
-                        <h3>Homard Bleu Breton Rôti</h3>
+                        <p class="carte-titre">Homard Bleu Breton Rôti</p>
 
-                        <h3>85€</h3>
+                        <p class="carte-prix">85€</p>
                     </div>
                     
                     <p>
@@ -425,9 +409,9 @@
 
                 <div>
                     <div>
-                        <h3>Pigeon de Racan en Deux Cuissons</h3>
+                        <p class="carte-titre">Pigeon de Racan en Deux Cuissons</p>
 
-                        <h3>58€</h3>
+                        <p class="carte-prix">58€</p>
                     </div>
                     
                     <p>
@@ -437,9 +421,10 @@
 
                 <div>
                     <div>
-                        <h3>Turbot Sauvage Poché au Lait d'Amande</h3>
+                        <p class="carte-titre">Turbot Sauvage Poché au Lait d'Amande</p>
+                        <p class="carte-prix">72€</p>
 
-                        <h3>72€</h3>
+                        <p>72€</p>
                     </div>
                     
                     <p>
@@ -457,9 +442,9 @@
 
                 <div>
                     <div>
-                        <h3>Saint-Jacques Poêlées au Caviar</h3>
+                        <p class="carte-titre">Saint-Jacques Poêlées au Caviar</p>
 
-                        <h3>42€</h3>
+                        <p class="carte-prix">42€</p>
                     </div>
                     
                     <p>
@@ -469,9 +454,9 @@
 
                 <div>
                     <div>
-                        <h3>Foie Gras Poêlé au Vin de Mousseux</h3>
+                        <p class="carte-titre">Foie Gras Poêlé au Vin de Mousseux</p>
 
-                        <h3>38€</h3>
+                        <p class="carte-prix">38€</p>
                     </div>
                     
                     <p>
@@ -481,9 +466,9 @@
 
                 <div>
                     <div>
-                        <h3>Tartare de Thon Rouge Akami</h3>
+                        <p class="carte-titre">Tartare de Thon Rouge Akami</p>
 
-                        <h3>36€</h3>
+                        <p class="carte-prix">36€</p>
                     </div>
                     
                     <p>
@@ -493,7 +478,8 @@
 
                 <div>
                     <div>
-                        <h3>Saint-Jacques Poêlées au Caviar</h3>
+                        <p class="carte-titre">Saint-Jacques Poêlées au Caviar</p>
+                        <p class="carte-prix">42€</p>
 
                         <h3>30€</h3>
                     </div>
@@ -514,9 +500,8 @@
 
                 <div>
                     <div>
-                        <h3>Sphère Chocolat & Feuille d'Or</h3>
-
-                        <h3>28€</h3>
+                        <p class="carte-titre">Sphère Chocolat & Feuille d'Or</p>
+                        <p class="carte-prix">28€</p>
                     </div>
                     
                     <p>
@@ -526,9 +511,8 @@
 
                 <div>
                     <div>
-                        <h3>Soufflé Chaud au Grand Marnier</h3>
-
-                        <h3>248€</h3>
+                        <p class="carte-titre">Soufflé Chaud au Grand Marnier</p>
+                        <p class="carte-prix">248€</p>
                     </div>
                     
                     <p>
@@ -538,9 +522,8 @@
 
                 <div>
                     <div>
-                        <h3>Mille-Feuille Intense à la Vanille Bleue</h3>
-
-                        <h3>26€</h3>
+                        <p class="carte-titre">Mille-Feuille Intense à la Vanille Bleue</p>
+                        <p class="carte-prix">26€</p>
                     </div>
                     
                     <p>
@@ -550,9 +533,9 @@
 
                 <div>
                     <div>
-                        <h3>Assiette d'Affinage de Fromages Rares</h3>
+                        <p class="carte-titre">Assiette d'Affinage de Fromages Rares</p>
+                        <p class="carte-prix">30€</p>
 
-                        <h3>30€</h3>
                     </div>
                     
                     <p>
