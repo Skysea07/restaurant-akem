@@ -249,41 +249,6 @@ SECTION HERO
     border-radius: 50px;
 }
 
-.vitre{
-    background: rgba(106, 108, 112, 0.68);
-    backdrop-filter: blur(2px);
-    -webkit-backdrop-filter: blur(2px);
-
-    border: 1px solid #C5A059;
-    
-    color: #C5A059;
-    
-    text-transform: uppercase;
-
-    width: 250px; 
-    padding: 14px 24px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.vitre a{
-    text-decoration: none;
-    font-size: 14px;
-    color: #C5A059;
-}
-
-.transform{
-    font-family: "Cormorant Garamond", serif;
-}
-
-.transform:hover{
-    transform: translateX(10px);
-    cursor: pointer;
-}
-
-
 .message{
     width: fit-content;
     padding: 10px 24px;
@@ -322,7 +287,6 @@ span{
 }
 
 .explorer{
-    font-size: 14px;
     font-weight: bold;
     background-color: #9E3B27;
     color: #F8F5F0;
@@ -335,10 +299,35 @@ span{
     border: 1px solid #C5A059;
 }
 
-.explorer > a {
-    text-decoration: none;
+
+.vitre{
+    background: rgba(106, 108, 112, 0.68);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+
+    border: 1px solid #C5A059;
+    
+    color: #C5A059;
+    
+    text-transform: uppercase;
+
+    width: 250px; 
+    padding: 14px 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boutons-action-hero a{
+    font-family: "Cormorant Garamond", serif;
+}
+
+.boutons-action-hero a:hover {
     color: #ffffff;
-    display: block;
+    background-color: #C5A059;
+    cursor: pointer;
+    
 }
 
 .parcours{
@@ -528,7 +517,7 @@ SECTION ESSEMCE
     color: #F8F5F0;
 }
 
-.citation + div{
+.citation + a{
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -545,9 +534,10 @@ SECTION ESSEMCE
     font-weight: 700;
 }
 
-.citation + div:hover{
-    transform: translateX(20px);
+.citation + a:hover{
+    background-color: #C5A059;
     cursor: pointer;
+    color: #ffffffd6;
 }
 
 /*=========================
