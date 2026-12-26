@@ -1002,12 +1002,12 @@ SECTION CARTE-MENU
 
     .nav-bar {
         height: 60px; 
-        padding: 0 16px;
+        padding: 0 10px;
         gap: 12px;
     }
 
     .logo-container{
-        height: 36px;
+        height: 40px;
         min-width: 0;
         max-width: calc(100% - 44px); /* Réservation place pour hamburger */
         display: flex;
