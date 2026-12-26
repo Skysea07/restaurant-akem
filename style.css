@@ -149,6 +149,13 @@ HEADER
     gap: 30px;
 }
 
+.boutons-action-hero a{
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1.5px;
+}
+
 .cta a{
     text-decoration: none;
     color: #ffffff;
