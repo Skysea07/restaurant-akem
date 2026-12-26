@@ -4,7 +4,39 @@
   --color-gold: #C5A059;
   --color-emerald: #1B3B2B;
   --color-terracotta: #9E3B27;
+  }
+
+  /* ==========================================================================
+   BARRE DE DÉFILEMENT PERSONNALISÉE
+   ========================================================================== */
+
+/* 1. Chrome, Edge, Safari : contrôle complet (largeur, arrondi, survol) */
+::-webkit-scrollbar {
+  width: 10px; /* Épaisseur de la barre */
 }
+
+::-webkit-scrollbar-track {
+  background-color: var(--color-onyx, #121212); /* Rail de fond */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-gold, #C5A059); /* Curseur doré */
+  border-radius: 999px; /* Extrémités bien arrondies */
+  border: 2px solid var(--color-onyx, #121212); /* Crée un léger espace autour du curseur */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-terracotta, #9E3B27); /* Change de couleur au survol */
+}
+
+/* 2. Firefox uniquement (évite d'écraser les styles WebKit sur Chrome/Edge) */
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-gold, #C5A059) var(--color-onyx, #121212);
+  }
+}
+
 
 * {
     margin: 0;
@@ -16,6 +48,9 @@
 
 html {
     scroll-behavior: smooth;
+    /*
+    scrollbar-width: thin;
+     scrollbar-color: var(--color-gold, #C5A059) var(--color-onyx, #121212);*/
 }
 
 body {
