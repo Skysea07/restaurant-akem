@@ -910,6 +910,7 @@ SECTION CARTE-MENU
     .nav-bar {
         height: 60px; 
         padding: 0 16px;
+        width: 100%;
     }
 
     .logo-container{
