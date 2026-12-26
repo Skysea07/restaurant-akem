@@ -117,17 +117,25 @@
             </a>          
         </div>
 
-        <nav class="nav-bar-nav">
+        <nav class="nav-bar-nav" id="main-nav" aria-label="Navigation principale">
             <ul class="nav-bar-ul">
-                <li><a href="#hero" class="active">Accueil</a></li>
-                <li><a href="#essence">L'essence</a></li>
-                <li><a href="#suggestion">Suggestion</a></li>
-                <li><a href="#carte">La Carte</a></li>
-                <li><a href="#reservation">Reservation</a></li>
+                <li><a href="#hero" class=" nav-bar-linkactive">Accueil</a></li>
+                <li><a href="#essence" class="nav-bar-link">L'essence</a></li>
+                <li><a href="#suggestion" class="nav-bar-link">Suggestion</a></li>
+                <li><a href="#carte" class="nav-bar-link">La Carte</a></li>
+                <li><a href="#reservation" class="nav-bar-link">Reservation</a></li>
             </ul>
         </nav>
 
-        <div class="cta reserver-nav"><a href="#reservation">Reserver une table</a></div>
+        <div class=" reserver-nav">
+            <a href="#reservation" class="cta">Reserver une table</a>
+
+            <button type="button" class="burger-menu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+        </div>
     
     </header>
 
@@ -578,6 +586,7 @@
     <footer style="background-color: #121212; color: #c5a059; text-align: center; padding: 20px;">
         &copy; 2024 Restaurant Akem. Tous droits réservés.
     </footer>
-    <script src="script.js"></script>
+
+    <script src="script.js" defer></script>
 </body>
 </html>
