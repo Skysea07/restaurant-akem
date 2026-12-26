@@ -543,182 +543,159 @@ SECTION ESSEMCE
 /*=========================
 SECTION SUGGESTION
 =========================*/
-.suggestion{
+/*=========================
+SECTION SUGGESTION (PC)
+=========================*/
+.suggestion {
     width: 100%;
-    
-    background-color: #1B3B2B;
-
-    align-items: center;
-    justify-content: center;
-
-    padding:100px;
-
-    border-top:2px solid #9E3B27;
-    border-bottom:2px solid #9E3B27;
-
+    background-color: var(--color-emerald, #1B3B2B);
+    padding: 100px;
+    border-top: 2px solid var(--color-terracotta, #9E3B27);
+    border-bottom: 2px solid var(--color-terracotta, #9E3B27);
     margin-bottom: 100px;
 }
 
-.suggestion-div-1{
-
-    margin-bottom: 20px;
-
-    justify-content: center;
-    align-items: center;
+.suggestion-div-1 {
+    margin-bottom: 40px;
     text-align: center;
 }
 
-.suggestion > .suggestion-div-1 > h3{
+.suggestion-div-1 > h3 {
     font-family: "Playfair Display", serif;
     font-weight: 400;
-    font-style: normal;
     font-size: 14px;
     line-height: 1.1;
     letter-spacing: 3px;
-
-    margin-bottom: 25px;
+    margin-bottom: 20px;
 }
 
-.suggestion > .suggestion-div-1 > h2{
+.suggestion-div-1 > h2 {
     font-family: "Playfair Display", serif;
     font-weight: 400;
-    font-style: normal;
     font-size: 40px;
     line-height: 1.1;
-
-    margin-bottom: 25px;
-    color: #F8F5F0;
+    margin-bottom: 20px;
+    color: var(--color-cream, #F8F5F0);
 }
 
-.suggestion > .suggestion-div-1 > p{
+.suggestion-div-1 > p {
     font-size: 16px;
     font-weight: 300;
-    font-style: normal;
     line-height: 1.75;
-
     margin-bottom: 20px;
-    color:#F8F5F0;
+    color: var(--color-cream, #F8F5F0);
 }
 
-.suggestion-div-2{
+.suggestion-div-2 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    gap: 24px;
 }
 
-.suggestion-div-2 > div{
+.suggestion-div-2 > div {
     display: flex;
     flex-direction: column;
-
-    height: 600px;
-
-    border: 1px solid #C5A059;
-    
+    border: 1px solid var(--color-gold, #C5A059);
     background-color: #12121252;
 }
 
-
-.suggestion-div-2 > div > div:nth-child(1), .suggestion-div-2 > div > div:nth-child(2), .suggestion-div-2 > div > div:nth-child(3){
+/* Bloc 1 : hauteur fixée uniquement sur la photo */
+.suggestion-div-2 > div > div:nth-child(1) {
     width: 100%;
-    height: 50%;
+    height: 260px;
     overflow: hidden;
 }
 
-.suggestion-div-2 > div > div:nth-child(1) > img{
+.suggestion-div-2 > div > div:nth-child(1) > img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border: 2px solid #c5a059;
+    display: block;
+    border-bottom: 2px solid var(--color-gold, #C5A059);
+    transition: transform 0.4s ease;
 }
 
-.suggestion-div-2 > div > div:nth-child(1) > img:hover{
-    transform: scale(1.1);
+.suggestion-div-2 > div > div:nth-child(1) > img:hover {
+    transform: scale(1.08);
     cursor: pointer;
 }
 
-.suggestion-div-2 > div > div:nth-child(2){
+/* Bloc 2 : hauteur libre pour ne jamais couper le bouton */
+.suggestion-div-2 > div > div:nth-child(2) {
     display: flex;
     flex-direction: column;
-    gap:20px;
-    padding-top: 30px;
-    padding:30px;
+    flex: 1;
+    gap: 16px;
+    padding: 28px;
 }
 
-.carte{
+.carte {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    align-items: center;
-
+    align-items: baseline;
+    gap: 12px;
 }
 
-.carte-titre{
-    font-size: 24px;
-    font-weight: 400px;
-    color: #E0E0E0;
-
+.carte-titre {
     font-family: 'Prata', serif;
     font-size: 22px;
+    font-weight: 400;
+    color: #E0E0E0;
+    transition: color 0.3s ease;
 }
 
-.carte-titre:hover{
-    color: #C5A059;
+.carte-titre:hover {
+    color: var(--color-gold, #C5A059);
 }
 
-.carte-prix{
+.carte-prix {
     font-family: 'Cormorant Garamond', serif;
     font-size: 24px;
-    font-weight: 900px;
-    color: #C5A059;
+    font-weight: 700;
+    color: var(--color-gold, #C5A059);
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
-.carte-sous-titre{
-    font-size: 18px;
-    font-weight: 500;
-    color: #c5a059;
-
-    font-family: 'Montserrat', serif;
+.carte-sous-titre {
+    font-family: 'Montserrat', sans-serif;
     font-size: 14px;
+    font-weight: 500;
+    color: var(--color-gold, #C5A059);
     text-transform: uppercase;
-    
 }
 
-.carte-description{
+.carte-description {
+    font-family: 'Montserrat', sans-serif;
     font-size: 14px;
     font-weight: 300;
     color: #E0E0E0;
-
-    font-family: 'Montserrat', serif;
-    font-size: 14px;
     line-height: 1.6;
-
-    margin-top: 10px;
-    margin-bottom: 20px;
-    
+    margin: 0;
 }
 
-.carte-cta{
+.carte-cta {
+    margin-top: auto;
+    font-family: 'Montserrat', sans-serif;
     font-size: 13px;
-    font-weight: bold;
+    font-weight: 700;
     background-color: #022715d6;
-    color: #c5a059;
+    color: var(--color-gold, #C5A059);
     display: flex;
     text-align: center;
     align-items: center;
     justify-content: center;
-    padding: 10px 24px;
-
-    border: 1px solid #c5a059;
-
+    padding: 12px 24px;
+    border: 1px solid var(--color-gold, #C5A059);
     text-transform: uppercase;
-
-    font-family: 'Montserrat', serif
+    transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
 }
 
-.carte-cta:hover{
-    transform: translateX(10px);
+.carte-cta:hover {
+    transform: translateX(6px);
     cursor: pointer;
-    background-color: #c5a059;
+    background-color: var(--color-gold, #C5A059);
     color: #022715d6;
 }
 
@@ -905,6 +882,17 @@ SECTION CARTE-MENU
     .col1 > div:nth-child(2){
         border: none;
     }
+
+    /*=======================
+    SUGGESTION
+    ===========================*/
+    .suggestion {
+        padding: 80px 50px;
+    }
+
+    .suggestion-div-2 > div > div:nth-child(2) {
+        padding: 22px;
+    }
 }
 
 
@@ -972,6 +960,11 @@ SECTION CARTE-MENU
 
     .suggestion-div-2 {
         grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+
+    .suggestion-div-2 > div > div:nth-child(1) {
+        height: 240px;
     }
    
 }
@@ -1221,22 +1214,39 @@ SECTION CARTE-MENU
     Suggestion
     ===========================*/
 
-    .suggestion{
+    .suggestion {
         padding: 50px 20px;
+        margin-bottom: 50px;
     }
 
-    .suggestion-div-1 > h2{
+    .suggestion-div-1 > h2 {
         font-size: 28px;
     }
 
-    .suggestion-div-1 > p{
+    .suggestion-div-1 > p {
         font-size: 14px;
     }
 
-     .suggestion-div-2{
+    .suggestion-div-2 {
         grid-template-columns: 1fr;
+        gap: 28px;
+    }
 
-       /* height: fit-content; */
+    .suggestion-div-2 > div > div:nth-child(1) {
+        height: 220px;
+    }
+
+    .suggestion-div-2 > div > div:nth-child(2) {
+        padding: 20px;
+        gap: 14px;
+    }
+
+    .carte-titre {
+        font-size: 20px;
+    }
+
+    .carte-prix {
+        font-size: 22px;
     }
 
 
